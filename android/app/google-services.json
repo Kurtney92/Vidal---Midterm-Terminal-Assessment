@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "447262422091",
+    "project_id": "ntc-strm",
+    "storage_bucket": "ntc-strm.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:447262422091:android:c8e0145c62d7a60a3c09ce",
+        "android_client_info": {
+          "package_name": "com.example.strmapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJoNRcXnZX7z8cUxmsfIPLWZxdBBRx9Tg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
